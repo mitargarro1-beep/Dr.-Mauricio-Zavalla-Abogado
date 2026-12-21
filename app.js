@@ -25,7 +25,7 @@ L&&L.stop();const hide=()=>{$('#pre').classList.add('off');L&&L.start()};addEven
 // Contenido dinámico
 $('#call').href='tel:+'+C.whatsapp;$('#wa').href=wa(C.mensajes.hola);$('#maps').href=C.negocio.mapa;$('#mapa').src=C.negocio.mapaEmbed;
 $('#foto').innerHTML=pic(C.imagenes.profesional,'Foto de '+C.negocio.nombre);$('#fachada').innerHTML=pic(C.imagenes.local,'Fachada del estudio');
-$('#cards').innerHTML=C.servicios.map(s=>`<article class="card px sd" tabindex="0" role="button" aria-expanded="false"><span class="ph">${pic(s.img,s.n)}</span><div class="card-front"><p class="title">${s.n}</p></div><div class="card-back"><p>${s.d}</p></div></article>`).join('');
+$('#cards').innerHTML=C.servicios.map(s=>`<article class="card sd" tabindex="0" role="button" aria-expanded="false"><span class="ph">${pic(s.img,s.n)}</span><div class="card-front"><p class="title">${s.n}</p></div><div class="card-back"><p>${s.d}</p></div></article>`).join('');
 // Tarjetas: en táctil, 1.er toque muestra la descripción y 2.º toque vuelve al estado original. En escritorio manda el hover.
 $$('.card').forEach(c=>{const t=()=>c.setAttribute('aria-expanded',c.classList.toggle('on'));c.onclick=()=>{if(!matchMedia('(hover:hover)').matches)t()};c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}}});
 $('#docs').innerHTML=C.docs.map(x=>`<li>${tx(x)}</li>`).join('');$('#pasos').innerHTML=C.pasos.map(x=>`<li>${tx(x)}</li>`).join('');
