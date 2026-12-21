@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Abogado en San Juan | Solicitá tu consulta presencial u online</title>
+<meta name="description" content="Estudio jurídico en San Juan: sucesorios, posesiones, accidentes de tránsito, jubilaciones, reajustes y divorcios. Solicitá tu consulta presencial u online.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Abogado Dr. Mauricio Zavalla | San Juan">
+<meta property="og:description" content="Solicitá tu consulta presencial u online por WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Crect width='10' height='10' fill='%230a0a0a'/%3E%3Crect x='2' y='2' width='6' height='6' fill='%23c8b88f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Rubik+Mono+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Logo adaptado de: From Uiverse.io by MMonograma - https://uiverse.io/MMonograma/light-jellyfish-49
+     MIT License, Copyright (c) MMonograma (Leandro Gabellotta) -->
+<template id="logo">
+<svg viewBox="30 14 140 142" aria-hidden="true">
+<defs><clipPath id="cp"><rect x="50" y="78" width="104" height="64"/></clipPath></defs>
+<g class="bk d1"><rect x="52" y="92" width="12" height="48" rx="3" fill="#5a5a5a"/></g>
+<g class="bk d2"><rect x="66" y="80" width="16" height="60" rx="3" fill="#8c8c8c"/></g>
+<g class="bk d3"><rect x="85" y="88" width="12" height="52" rx="3" fill="#6f6f6f"/></g>
+<g class="bk d5"><rect x="117" y="84" width="16" height="56" rx="3" fill="#a6a6a6"/></g>
+<g class="bk d6"><rect x="136" y="96" width="12" height="44" rx="3" fill="#4a4a4a"/></g>
+<g class="bk d7"><g transform="rotate(14 150 140)"><rect x="150" y="86" width="12" height="54" rx="3" fill="#7c7c7c"/></g></g>
+<g class="bk d4"><g class="lf"><g transform="translate(100 0)">
+<rect class="cv" x="0" y="84" width="14" height="56" rx="3" fill="#e4e4e4"/>
+<g class="pg"><rect x="0" y="84" width="44" height="56" rx="4" fill="#bdbdbd"/><rect x="0" y="87" width="41" height="50" rx="3" fill="#f2f2f2"/><path d="M7 97h27M7 103h27M7 109h24M7 115h27M7 121h27" stroke="#9a9a9a" stroke-width="1.2" stroke-linecap="round"/></g>
+</g></g></g>
+<g clip-path="url(#cp)"><rect class="sh" x="40" y="78" width="10" height="64" fill="#fff"/></g>
+</svg>
+</template>
+
+<div id="pre" role="status" aria-label="Cargando"></div>
+
+<header id="hd">
+  <a href="#top" class="brand" data-c="negocio.nombre"></a>
+  <nav aria-label="Principal"><a href="#servicios">Servicios</a><a href="#sobre">Sobre mí</a><a href="#consulta">Primera {reserva}</a><a href="#faq">Preguntas</a><a href="#ubicacion">Ubicación</a></nav>
+  <a class="btn" href="#reserva">Solicitar {reserva}</a>
+</header>
+
+<main id="top">
+<section class="hero stripes">
+  <div id="logoH" class="logo px"></div>
+  <h1 data-c="textos.heroTitulo"></h1>
+  <p class="lead" data-c="textos.heroTexto"></p>
+  <div class="row"><a class="btn big" href="#reserva">Solicitar {reserva}</a><a class="btn ghost big" id="call">Llamar</a></div>
+</section>
+
+<section id="servicios"><div class="in"><h2 class="rv">Áreas de práctica</h2><div id="cards" class="grid"></div></div></section>
+
+<section id="sobre"><div class="in two">
+  <div id="foto" class="ph3 px sd"></div>
+  <div class="pn px sd"><h2 class="rv">Sobre el estudio</h2><p data-c="textos.sobre"></p><p><b data-c="negocio.matricula"></b></p><p data-c="negocio.colegio"></p><p class="big"><b data-c="negocio.anios"></b> años de experiencia</p></div>
+</div></section>
+
+<section id="consulta"><div class="in"><h2 class="rv">Cómo es la primera {reserva}</h2><p class="lead" data-c="textos.consulta"></p>
+  <div class="two"><div class="pn px sd"><h3>Qué llevar</h3><ul id="docs"></ul></div><div class="pn px sd"><h3>Cómo reservar en 3 pasos</h3><ol id="pasos"></ol></div></div>
+</div></section>
+
+<section id="reserva"><div class="in"><h2 class="rv">Solicitá tu {reserva}</h2><p class="lead">Tu solicitud se envía por WhatsApp y queda sujeta a confirmación.</p>
+<div class="pn form">
+<form id="f" novalidate>
+  <h3>1. Elegí día y horario</h3><div id="dias" class="chips"></div><div id="horas" class="chips" aria-live="polite"></div>
+  <h3>2. Completá tus datos</h3><div id="campos"></div>
+  <p id="urg" hidden></p>
+  <input id="hp" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <div id="err" aria-live="polite" tabindex="-1"></div>
+  <button class="btn big" type="submit">Enviar solicitud por WhatsApp</button>
+</form>
+<div id="ok" hidden><h3>Solicitud lista</h3><p data-c="mensajes.ok"></p>
+  <div class="row"><a class="btn big" id="reab" target="_blank" rel="noopener">Abrir WhatsApp de nuevo</a><button class="btn ghost big" id="ics" type="button">Descargar .ics (solicitado)</button></div>
+  <details><summary>¿No se abrió WhatsApp? Copiá el mensaje</summary><textarea id="txt" readonly rows="8" data-lenis-prevent></textarea><button class="btn ghost" id="cp" type="button">Copiar</button></details>
+</div>
+</div></div></section>
+
+<section id="ubicacion"><div class="in"><h2 class="rv">Dónde y cuándo atendemos</h2><p class="lead"><span data-c="negocio.direccion"></span>. Atención online disponible.</p>
+  <div class="two"><iframe id="mapa" title="Mapa de ubicación" loading="lazy"></iframe><div class="pn px sd"><dl id="hrs"></dl><a class="btn" id="maps" target="_blank" rel="noopener">Ver en Google Maps</a></div></div>
+  <div id="fachada" class="ph3 wide px sd"></div>
+</div></section>
+
+<section id="faq"><div class="in"><h2 class="rv">Preguntas frecuentes</h2><div id="qa"></div></div></section>
+</main>
+
+<footer class="stripes"><p data-c="negocio.nombre"></p><p data-c="legal.aviso"></p><p>Esta página no usa cookies. <a href="#" data-priv>Política de privacidad</a></p></footer>
+<a id="wa" class="fab" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">WhatsApp</a>
+<dialog id="priv" data-lenis-prevent><h3>Política de privacidad</h3><div id="pt"></div><form method="dialog"><button class="btn">Cerrar</button></form></dialog>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

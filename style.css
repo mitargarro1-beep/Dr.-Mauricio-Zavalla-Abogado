@@ -1,0 +1,73 @@
+/* Tarjetas: From Uiverse.io by alexruix - https://uiverse.io/alexruix/new-newt-64
+   MIT License, Copyright (c) alexruix (Alex Ruiz)
+   Fondo: From Uiverse.io by jeremyssocial - https://uiverse.io/jeremyssocial/afraid-sheep-52
+   MIT License, Copyright (c) jeremyssocial (nr.bln)
+   Logo: From Uiverse.io by MMonograma - https://uiverse.io/MMonograma/light-jellyfish-49
+   MIT License, Copyright (c) MMonograma (Leandro Gabellotta) */
+:root{--bg:#0a0a0a;--pn:rgba(24,24,24,.96);--tx:#ececec;--mu:#b8b8b8;--ac:#c8b88f;--ln:#3d3d3d;--r:10px;
+--ft:"Rubik Mono One","Arial Black",Impact,sans-serif;--fb:"JetBrains Mono",ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+/* Lenis (el nativo suave queda solo como respaldo si Lenis no carga) */
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis.lenis-stopped{overflow:hidden}.lenis.lenis-scrolling iframe{pointer-events:none}[data-lenis-prevent]{overscroll-behavior:contain}
+.px,.sd{will-change:transform,translate,opacity}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 1rem/1.7 var(--fb);overflow-x:clip}
+main{overflow-x:clip}a{color:var(--ac)}:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+h1,h2,h3,.brand,.title{font-family:var(--ft);font-weight:400;text-wrap:balance}
+h1{font-size:clamp(1.3rem,4.6vw,2.4rem);line-height:1.35;margin:.6em 0}
+h2{font-size:clamp(1.1rem,3.4vw,1.8rem);line-height:1.4;margin:0 0 .8em}h3{font-size:1rem;margin:1.4em 0 .8em}
+p{margin:0 0 1em}.lead{max-width:60ch;margin:0 auto 1.6em;color:var(--mu)}.big{font-size:1.1rem}
+/* Fondo animado (solo hero y footer: el resto va en negro sólido para leer bien) */
+.stripes{background:#121212 linear-gradient(135deg,#121212 25%,#1a1a1a 25%,#1a1a1a 50%,#121212 50%,#121212 75%,#1a1a1a 75%,#1a1a1a);background-size:40px 40px;animation:move 4s linear infinite}
+@keyframes move{to{background-position:40px 40px}}
+#hd{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 18px;background:rgba(10,10,10,.94);border-bottom:1px solid var(--ln)}
+.brand{color:var(--tx);text-decoration:none;font-size:.8rem}nav{display:none;gap:18px}nav a{color:var(--mu);text-decoration:none;font-size:.85rem}nav a:hover{color:var(--ac)}
+@media(min-width:900px){nav{display:flex}}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border:2px solid var(--ac);border-radius:6px;background:var(--ac);color:#0a0a0a;font:700 .9rem var(--fb);text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ac)}.btn.big{min-height:56px;padding:0 30px;font-size:1rem}.btn:hover{filter:brightness(1.12)}
+.row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+section,footer{padding:clamp(64px,10vw,110px) 20px;text-align:center}footer{padding:48px 20px;font-size:.85rem;color:var(--mu)}
+.in{max-width:1040px;margin:auto}.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-top:90px}
+.logo{width:min(88vw,460px)}.logo svg,#pre svg{width:100%;height:auto;overflow:visible}#pre svg{width:min(72vw,380px)}
+#pre{position:fixed;inset:0;z-index:99;background:var(--bg);display:flex;align-items:center;justify-content:center;transition:opacity .6s,visibility .6s}#pre.off{opacity:0;visibility:hidden}
+.pn{background:var(--pn);border:1px solid var(--ln);border-radius:var(--r);padding:clamp(20px,4vw,34px)}
+.two{display:grid;gap:28px;align-items:center}@media(min-width:800px){.two{grid-template-columns:1fr 1fr}}
+.ph,.ph3{background:linear-gradient(160deg,#2c2c2c,#121212);display:block}
+.ph3{aspect-ratio:3/4;width:min(100%,320px);margin:auto;border-radius:var(--r);overflow:hidden;border:1px solid var(--ln)}.ph3.wide{margin-top:28px}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}.ph3 img{width:100%;height:100%;object-fit:cover}
+ul,ol{text-align:left;padding-left:1.3em;margin:0}li{margin-bottom:.7em}
+iframe{width:100%;height:320px;border:1px solid var(--ln);border-radius:var(--r);background:#1a1a1a}
+dl{margin:0 0 1.2em;text-align:left}dl div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--ln)}dt{font-weight:700}dd{margin:0;color:var(--mu)}
+/* Tarjetas de servicios (adaptación Uiverse, en negro y gris) */
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:34px}
+.card{position:relative;width:min(100%,240px);aspect-ratio:3/4;color:#fff;line-height:150%;padding:16px;outline:5px solid #d2d2d2;border-radius:8px;background:linear-gradient(to top,#111,#4d4d4d);overflow:hidden;cursor:pointer}
+.card .ph{position:absolute;inset:0}.card::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.9),transparent 60%)}
+.card-front{z-index:1;bottom:16px;left:0;position:absolute;width:100%;padding:0 12px;text-align:center;transition:transform 1s cubic-bezier(.785,.135,.15,.86)}
+.card-back{z-index:2;position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(14,14,14,.94);transform:translateX(120%);transition:transform 1s cubic-bezier(.785,.135,.15,.86)}
+.title{font-size:.78rem;line-height:1.5;margin:0}.title::after{content:"";display:block;width:50%;height:2px;margin:8px auto 0;border-radius:50%;background:#fff}
+.card{-webkit-tap-highlight-color:transparent}
+.card.on .card-front{transform:translateX(-100%)}.card.on .card-back{transform:translateX(0)}
+@media(hover:hover){.card:hover .card-front{transform:translateX(-100%)}.card:hover .card-back{transform:translateX(0)}}
+/* Formulario */
+.form{max-width:680px;margin:auto;text-align:left}.fld{margin-bottom:16px}label{display:block;font-weight:700;margin-bottom:6px}
+input:not([type=checkbox]),select,textarea{width:100%;min-height:48px;padding:10px 12px;border:1px solid #6a6a6a;border-radius:6px;background:#161616;color:var(--tx);font:inherit}
+small{display:block;color:var(--mu);margin-top:4px}.ck{display:flex;gap:12px;align-items:flex-start;margin:18px 0}.ck input{width:24px;height:24px;margin-top:4px;flex:none}.ck label{font-weight:400;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}.chip{min-height:48px;padding:0 16px;border:1px solid #6a6a6a;border-radius:6px;background:#161616;color:var(--tx);font:inherit;cursor:pointer}.chip[aria-pressed=true]{background:var(--ac);color:#0a0a0a;border-color:var(--ac);font-weight:700}
+#err{color:#ffb4b4;margin-bottom:12px}#urg{padding:12px;border:1px solid var(--ac);border-radius:6px}.hp{position:absolute;left:-9999px;width:1px;height:1px}
+#ok{text-align:center}#ok textarea{margin:12px 0}details{text-align:left;margin:14px 0;border:1px solid var(--ln);border-radius:var(--r);padding:12px 16px;background:var(--pn)}summary{cursor:pointer;font-weight:700;min-height:32px}
+#qa{max-width:760px;margin:auto}
+dialog{max-width:560px;width:92vw;background:#161616;color:var(--tx);border:1px solid var(--ac);border-radius:var(--r)}dialog::backdrop{background:rgba(0,0,0,.8)}
+.fab{position:fixed;right:16px;bottom:16px;z-index:30;display:flex;align-items:center;min-height:52px;padding:0 20px;border-radius:30px;background:var(--ac);color:#0a0a0a;font-weight:700;text-decoration:none;box-shadow:0 4px 18px #000}
+/* Reveal por palabra */
+.w{opacity:.14;transition:opacity .3s}.w.on,.static .w{opacity:1}
+/* Logo: los libros caen y se ordenan, brilla una vez, y el libro claro se abre */
+.bk{animation:drop .9s cubic-bezier(.3,1.35,.5,1) both}
+.d1{animation-delay:.1s}.d2{animation-delay:.3s}.d3{animation-delay:.5s}.d4{animation-delay:.7s}.d5{animation-delay:.9s}.d6{animation-delay:1.1s}.d7{animation-delay:1.3s}
+@keyframes drop{from{transform:translateY(-130px);opacity:0}to{transform:none;opacity:1}}
+.sh{opacity:0;animation:sh 1.4s 1.9s both}@keyframes sh{0%{transform:translateX(0);opacity:0}25%{opacity:.3}100%{transform:translateX(120px);opacity:0}}
+.lf,.cv,.pg{transform-box:fill-box}.cv{transform-origin:0 50%}.pg{transform-origin:0 50%;transform:scaleX(.001)}
+#pre .lf{animation:lf 8s ease-in-out 3s infinite}#pre .cv{animation:cv 8s ease-in-out 3s infinite}#pre .pg{animation:pg 8s ease-in-out 3s infinite}
+@keyframes lf{0%,6%{transform:none}14%,62%{transform:translateY(-62px)}72%,100%{transform:none}}
+@keyframes cv{0%,8%{transform:scaleX(1)}16%,60%{transform:scaleX(.001)}70%,100%{transform:scaleX(1)}}
+@keyframes pg{0%,8%{transform:scaleX(.001)}16%,60%{transform:scaleX(1)}70%,100%{transform:scaleX(.001)}}
+#logoH svg{animation:br 7s ease-in-out infinite}@keyframes br{50%{transform:scale(1.015)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.pg{transform:scaleX(.001)!important}}
